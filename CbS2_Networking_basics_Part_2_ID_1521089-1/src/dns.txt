@@ -1,0 +1,3 @@
+my. site: type A, class IN
+A — запрос IPv4-адреса домена.
+IN — класс Internet.

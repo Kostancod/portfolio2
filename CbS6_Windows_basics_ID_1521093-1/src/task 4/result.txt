@@ -1,0 +1,37 @@
+﻿WINDOWS FIREWALL RULES REPORT
+================================
+Computer: DESKTOP-NUA9AD8
+Date: 12/14/2026 15:49:03
+
+Rule name: Block_http_conn
+Enabled: True
+Protocol: TCP
+Local port: 80
+Remote port: Any
+Action: Block
+Profile: Any
+--------------------------------
+Rule name: Allow_rdp_conn
+Enabled: True
+Protocol: TCP
+Local port: 3389
+Remote port: Any
+Action: Allow
+Profile: Any
+--------------------------------
+Rule name: Block_ftp_conn
+Enabled: True
+Protocol: TCP
+Local port: Any
+Remote port: 21
+Action: Block
+Profile: Any
+--------------------------------
+Rule name: Block_ping_conn
+Enabled: True
+Protocol: ICMPv4
+Local port: RPC, RPCEPMap, IPHTTPSIn
+Remote port: Any
+Action: Block
+Profile: Any
+--------------------------------
